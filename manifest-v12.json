@@ -1,7 +1,7 @@
 {
-  "version": 202611120939,
-  "size": 3074688,
-  "sha256": "d21a284f73845bde71fce223945b6248484f3d6b69311f9abf9fcd93a718e55d",
-  "sig": "MEUCIQDp6+jE7DZIb6SdCS5ht0oBH27N9dA/Y8MFxgFjlTZjpwIgJfvQ7EdN1BfDYth9qoElYQ8wz85vBmEE45DeT0T/IYw=",
-  "url": "https://raw.githubusercontent.com/Banthum/bmsmachine-firmware/main/firmware/v12-202611120939.bin"
+  "version": 202611260932,
+  "size": 3357984,
+  "sha256": "aa48a0082c683b720c234659b3a5bc19e0af3fe14a24a68f928c6a33bea8ab67",
+  "sig": "MEUCIQCgHaTySBPoE9Rc+uWmBQO7j9sCoSP32KueY9Qi+XAIawIgdjZ/NRMQogmuoja+v2GKfx4Eor2CRcNpluVx7yvHDYA=",
+  "url": "https://raw.githubusercontent.com/Banthum/bmsmachine-firmware/main/firmware/v12-202611260932.bin"
 }
